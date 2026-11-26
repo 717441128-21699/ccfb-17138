@@ -1,0 +1,28 @@
+{
+  "name": "bamboo-line-scan-qc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "竹席/竹帘线扫相机拼接、篾片测量与瑕疵识别系统",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "benchmark": "tsx scripts/benchmark.ts",
+    "check:browser": "node scripts/browser-check.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.17",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright-core": "^1.65.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  }
+}

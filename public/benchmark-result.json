@@ -1,0 +1,955 @@
+{
+  "cases": [
+    {
+      "label": "moso/fine-5/seed101",
+      "speciesId": "moso",
+      "specId": "fine-5",
+      "seed": 101,
+      "widthMaeMm": 0.03527906987205882,
+      "widthMaxAbsMm": 0.0629152785895748,
+      "gapMaeMm": 0.039163334917946865,
+      "gapMaxAbsMm": 0.0729734956373751,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 85,
+      "nodeFalseAlarms": 0,
+      "processingMs": 459.03650000000005,
+      "pixels": 5109632
+    },
+    {
+      "label": "moso/fine-5/seed202",
+      "speciesId": "moso",
+      "specId": "fine-5",
+      "seed": 202,
+      "widthMaeMm": 0.0409637754442711,
+      "widthMaxAbsMm": 0.06608923957793333,
+      "gapMaeMm": 0.04529353793618913,
+      "gapMaxAbsMm": 0.06980311745710333,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 6,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 1,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 84,
+      "nodeFalseAlarms": 0,
+      "processingMs": 420.6480999999999,
+      "pixels": 5109632
+    },
+    {
+      "label": "moso/standard-8/seed101",
+      "speciesId": "moso",
+      "specId": "standard-8",
+      "seed": 101,
+      "widthMaeMm": 0.035583154175702604,
+      "widthMaxAbsMm": 0.07201862234325063,
+      "gapMaeMm": 0.03539352093853018,
+      "gapMaxAbsMm": 0.06373128133754835,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 66,
+      "nodeFalseAlarms": 0,
+      "processingMs": 460.96860000000015,
+      "pixels": 6227364
+    },
+    {
+      "label": "moso/standard-8/seed202",
+      "speciesId": "moso",
+      "specId": "standard-8",
+      "seed": 202,
+      "widthMaeMm": 0.03764642652122679,
+      "widthMaxAbsMm": 0.05419401566090354,
+      "gapMaeMm": 0.046346208287289366,
+      "gapMaxAbsMm": 0.06934565687623495,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 68,
+      "nodeFalseAlarms": 0,
+      "processingMs": 431.6552999999999,
+      "pixels": 6227364
+    },
+    {
+      "label": "moso/wide-14/seed101",
+      "speciesId": "moso",
+      "specId": "wide-14",
+      "seed": 101,
+      "widthMaeMm": 0.03997556738380936,
+      "widthMaxAbsMm": 0.06784766056879121,
+      "gapMaeMm": 0.045611810568856645,
+      "gapMaxAbsMm": 0.07477031003294021,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 46,
+      "nodeFalseAlarms": 0,
+      "processingMs": 558.8762999999999,
+      "pixels": 7471156
+    },
+    {
+      "label": "moso/wide-14/seed202",
+      "speciesId": "moso",
+      "specId": "wide-14",
+      "seed": 202,
+      "widthMaeMm": 0.041611606137576015,
+      "widthMaxAbsMm": 0.06381119913412547,
+      "gapMaeMm": 0.0455902614354557,
+      "gapMaxAbsMm": 0.06411370096054947,
+      "counts": {
+        "insectHole": 4,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 1,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 47,
+      "nodeFalseAlarms": 0,
+      "processingMs": 575.2997000000005,
+      "pixels": 7471156
+    },
+    {
+      "label": "qingpi/fine-5/seed101",
+      "speciesId": "qingpi",
+      "specId": "fine-5",
+      "seed": 101,
+      "widthMaeMm": 0.03680517486513102,
+      "widthMaxAbsMm": 0.0628219496941913,
+      "gapMaeMm": 0.04243574057737359,
+      "gapMaxAbsMm": 0.07389940762126801,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 100,
+      "nodeFalseAlarms": 0,
+      "processingMs": 418.85989999999947,
+      "pixels": 5109632
+    },
+    {
+      "label": "qingpi/fine-5/seed202",
+      "speciesId": "qingpi",
+      "specId": "fine-5",
+      "seed": 202,
+      "widthMaeMm": 0.034619803860983636,
+      "widthMaxAbsMm": 0.06417375537582526,
+      "gapMaeMm": 0.03820318996517186,
+      "gapMaxAbsMm": 0.06144451052945976,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 100,
+      "nodeFalseAlarms": 0,
+      "processingMs": 365.76760000000013,
+      "pixels": 5109632
+    },
+    {
+      "label": "qingpi/standard-8/seed101",
+      "speciesId": "qingpi",
+      "specId": "standard-8",
+      "seed": 101,
+      "widthMaeMm": 0.04509050537175271,
+      "widthMaxAbsMm": 0.07211008006303565,
+      "gapMaeMm": 0.04798210970935697,
+      "gapMaxAbsMm": 0.081547562890945,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 6,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 1,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 78,
+      "nodeFalseAlarms": 0,
+      "processingMs": 424.16820000000007,
+      "pixels": 6227364
+    },
+    {
+      "label": "qingpi/standard-8/seed202",
+      "speciesId": "qingpi",
+      "specId": "standard-8",
+      "seed": 202,
+      "widthMaeMm": 0.039009204293159794,
+      "widthMaxAbsMm": 0.08259842619568758,
+      "gapMaeMm": 0.03590066780139153,
+      "gapMaxAbsMm": 0.08701878743153979,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 78,
+      "nodeFalseAlarms": 0,
+      "processingMs": 432.20420000000104,
+      "pixels": 6227364
+    },
+    {
+      "label": "qingpi/wide-14/seed101",
+      "speciesId": "qingpi",
+      "specId": "wide-14",
+      "seed": 101,
+      "widthMaeMm": 0.038380783769552985,
+      "widthMaxAbsMm": 0.06576661932743377,
+      "gapMaeMm": 0.044730250147567485,
+      "gapMaxAbsMm": 0.061750052509117914,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 56,
+      "nodeFalseAlarms": 0,
+      "processingMs": 531.2078000000001,
+      "pixels": 7471156
+    },
+    {
+      "label": "qingpi/wide-14/seed202",
+      "speciesId": "qingpi",
+      "specId": "wide-14",
+      "seed": 202,
+      "widthMaeMm": 0.038260941138545765,
+      "widthMaxAbsMm": 0.05611564154249393,
+      "gapMaeMm": 0.03926672434071681,
+      "gapMaxAbsMm": 0.06149518103514451,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 59,
+      "nodeFalseAlarms": 0,
+      "processingMs": 621.4304999999986,
+      "pixels": 7471156
+    },
+    {
+      "label": "cizhu/fine-5/seed101",
+      "speciesId": "cizhu",
+      "specId": "fine-5",
+      "seed": 101,
+      "widthMaeMm": 0.02944543729053084,
+      "widthMaxAbsMm": 0.05911153730186314,
+      "gapMaeMm": 0.03131514353290741,
+      "gapMaxAbsMm": 0.04889353156235887,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 73,
+      "nodeFalseAlarms": 0,
+      "processingMs": 454.3201000000008,
+      "pixels": 5109632
+    },
+    {
+      "label": "cizhu/fine-5/seed202",
+      "speciesId": "cizhu",
+      "specId": "fine-5",
+      "seed": 202,
+      "widthMaeMm": 0.027846227214971837,
+      "widthMaxAbsMm": 0.049796307801177164,
+      "gapMaeMm": 0.031772557327353526,
+      "gapMaxAbsMm": 0.0564966439258765,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 71,
+      "nodeFalseAlarms": 0,
+      "processingMs": 438.58979999999974,
+      "pixels": 5109632
+    },
+    {
+      "label": "cizhu/standard-8/seed101",
+      "speciesId": "cizhu",
+      "specId": "standard-8",
+      "seed": 101,
+      "widthMaeMm": 0.031035402492615827,
+      "widthMaxAbsMm": 0.05250559546963984,
+      "gapMaeMm": 0.037738029943923085,
+      "gapMaxAbsMm": 0.06470293249303061,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 57,
+      "nodeFalseAlarms": 0,
+      "processingMs": 522.386199999999,
+      "pixels": 6227364
+    },
+    {
+      "label": "cizhu/standard-8/seed202",
+      "speciesId": "cizhu",
+      "specId": "standard-8",
+      "seed": 202,
+      "widthMaeMm": 0.02542006449593215,
+      "widthMaxAbsMm": 0.04530736184610529,
+      "gapMaeMm": 0.026579135444231346,
+      "gapMaxAbsMm": 0.05082544391156163,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 56,
+      "nodeFalseAlarms": 0,
+      "processingMs": 504.66229999999996,
+      "pixels": 6227364
+    },
+    {
+      "label": "cizhu/wide-14/seed101",
+      "speciesId": "cizhu",
+      "specId": "wide-14",
+      "seed": 101,
+      "widthMaeMm": 0.02825147656313547,
+      "widthMaxAbsMm": 0.048796971999735206,
+      "gapMaeMm": 0.030381992373660103,
+      "gapMaxAbsMm": 0.058639998072484545,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 39,
+      "nodeFalseAlarms": 0,
+      "processingMs": 593.6077000000005,
+      "pixels": 7471156
+    },
+    {
+      "label": "cizhu/wide-14/seed202",
+      "speciesId": "cizhu",
+      "specId": "wide-14",
+      "seed": 202,
+      "widthMaeMm": 0.027103331821858846,
+      "widthMaxAbsMm": 0.04967992856107095,
+      "gapMaeMm": 0.02132291418338979,
+      "gapMaxAbsMm": 0.055985880888823836,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 39,
+      "nodeFalseAlarms": 0,
+      "processingMs": 507.3217999999997,
+      "pixels": 7471156
+    },
+    {
+      "label": "nanzhu-spotted/fine-5/seed101",
+      "speciesId": "nanzhu-spotted",
+      "specId": "fine-5",
+      "seed": 101,
+      "widthMaeMm": 0.04150146464616143,
+      "widthMaxAbsMm": 0.0628288600980218,
+      "gapMaeMm": 0.04709515929274985,
+      "gapMaxAbsMm": 0.07090869368818775,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 90,
+      "nodeFalseAlarms": 0,
+      "processingMs": 359.89200000000164,
+      "pixels": 5109632
+    },
+    {
+      "label": "nanzhu-spotted/fine-5/seed202",
+      "speciesId": "nanzhu-spotted",
+      "specId": "fine-5",
+      "seed": 202,
+      "widthMaeMm": 0.03199595588717753,
+      "widthMaxAbsMm": 0.053086946537413304,
+      "gapMaeMm": 0.03572474648704894,
+      "gapMaxAbsMm": 0.06473496689385383,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 93,
+      "nodeFalseAlarms": 0,
+      "processingMs": 341.05769999999757,
+      "pixels": 5109632
+    },
+    {
+      "label": "nanzhu-spotted/standard-8/seed101",
+      "speciesId": "nanzhu-spotted",
+      "specId": "standard-8",
+      "seed": 101,
+      "widthMaeMm": 0.037868820109854325,
+      "widthMaxAbsMm": 0.06984136541892383,
+      "gapMaeMm": 0.042984331057044835,
+      "gapMaxAbsMm": 0.08369755878059015,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 72,
+      "nodeFalseAlarms": 0,
+      "processingMs": 440.77820000000065,
+      "pixels": 6227364
+    },
+    {
+      "label": "nanzhu-spotted/standard-8/seed202",
+      "speciesId": "nanzhu-spotted",
+      "specId": "standard-8",
+      "seed": 202,
+      "widthMaeMm": 0.038501560530719736,
+      "widthMaxAbsMm": 0.06542018378766912,
+      "gapMaeMm": 0.04191538701477263,
+      "gapMaxAbsMm": 0.0617293855474812,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 71,
+      "nodeFalseAlarms": 0,
+      "processingMs": 436.39990000000034,
+      "pixels": 6227364
+    },
+    {
+      "label": "nanzhu-spotted/wide-14/seed101",
+      "speciesId": "nanzhu-spotted",
+      "specId": "wide-14",
+      "seed": 101,
+      "widthMaeMm": 0.04716435028257919,
+      "widthMaxAbsMm": 0.08998554435204298,
+      "gapMaeMm": 0.054570118817413,
+      "gapMaxAbsMm": 0.08522360643933302,
+      "counts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 48,
+      "nodeFalseAlarms": 0,
+      "processingMs": 483.8001000000004,
+      "pixels": 7471156
+    },
+    {
+      "label": "nanzhu-spotted/wide-14/seed202",
+      "speciesId": "nanzhu-spotted",
+      "specId": "wide-14",
+      "seed": 202,
+      "widthMaeMm": 0.047449557180292604,
+      "widthMaxAbsMm": 0.08506849834001073,
+      "gapMaeMm": 0.051610405800626445,
+      "gapMaxAbsMm": 0.07923526929704128,
+      "counts": {
+        "insectHole": 4,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "missed": {
+        "insectHole": 1,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "falsePositives": {
+        "insectHole": 0,
+        "mold": 0,
+        "crack": 0,
+        "greenResidue": 0
+      },
+      "truthCounts": {
+        "insectHole": 5,
+        "mold": 5,
+        "crack": 5,
+        "greenResidue": 5
+      },
+      "nodeCount": 50,
+      "nodeFalseAlarms": 0,
+      "processingMs": 513.836299999999,
+      "pixels": 7471156
+    }
+  ],
+  "aggregate": {
+    "widthMaeMm": 0.0361796798753278,
+    "widthP95AbsMm": 0.0629152785895748,
+    "widthMaxAbsMm": 0.08998554435204298,
+    "gapMaeMm": 0.0396722126352205,
+    "gapP95AbsMm": 0.06785887831479664,
+    "gapMaxAbsMm": 0.08701878743153979,
+    "totalTruth": {
+      "insectHole": 120,
+      "mold": 120,
+      "crack": 120,
+      "greenResidue": 120
+    },
+    "totalMissed": {
+      "insectHole": 2,
+      "mold": 0,
+      "crack": 0,
+      "greenResidue": 0
+    },
+    "missRate": {
+      "insectHole": 0.016666666666666666,
+      "mold": 0,
+      "crack": 0,
+      "greenResidue": 0
+    },
+    "totalFalsePositives": {
+      "insectHole": 0,
+      "mold": 0,
+      "crack": 2,
+      "greenResidue": 0
+    },
+    "nodeCount": 1626,
+    "nodeFalseAlarms": 0,
+    "nodeFalseAlarmRate": 0,
+    "avgMsPerMegaPixel": 75.0789790512114,
+    "throughputMPerMinAtLineBudget": 40.57090857304245
+  },
+  "passed": true,
+  "createdAt": "2026-11-26T20:00:27.473Z"
+}
